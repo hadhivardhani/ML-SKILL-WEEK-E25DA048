@@ -1,0 +1,20 @@
+
+# Customer Segmentation Using K-Means
+
+An unsupervised machine learning project that groups mall customers based on their annual income and spending behaviour using K-Means Clustering.
+
+## Tools Used
+- Python
+- Pandas, NumPy, Matplotlib
+- Scikit-learn
+- Jupyter Notebook
+
+## Workflow
+- Load and preprocess the dataset.
+- Select and scale relevant features.
+- Train K-Means with 5 clusters.
+- Visualize and interpret customer segments.
+- Evaluate using Silhouette Score.
+
+## Objective
+To identify customer groups and understand how segmentation can support targeted marketing strategies.
